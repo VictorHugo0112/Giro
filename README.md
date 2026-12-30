@@ -62,7 +62,7 @@ Giro/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Giro.git
+git clone https://github.com/VictorHugo0112/Giro.git
 cd Giro
 ```
 
